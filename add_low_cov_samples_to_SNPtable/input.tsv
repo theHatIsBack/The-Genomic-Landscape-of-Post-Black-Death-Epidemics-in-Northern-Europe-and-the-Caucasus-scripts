@@ -1,0 +1,10 @@
+Genome_ID	ancient_sample	bam_file
+USK13	TRUE	/RAID/data/Yersinia_Pestis/bams/this_study_bams/USK13_merged.bam
+CB010	TRUE	/RAID/data/Yersinia_Pestis/bams/this_study_bams/CB010_merged.bam
+CB044	TRUE	/RAID/data/Yersinia_Pestis/bams/this_study_bams/CB044_merged.bam
+SK079	TRUE	/RAID/data/Yersinia_Pestis/bams/this_study_bams/SK79_merged.bam
+EIN2927	TRUE	/RAID/data/Yersinia_Pestis/bams/this_study_bams/EIN2927_merged.bam
+LUN409	TRUE	/RAID/data/Yersinia_Pestis/bams/this_study_bams/LUN409_merged.bam
+LUN361U	TRUE	/RAID/data/Yersinia_Pestis/bams/this_study_bams/LUN361_merged.bam
+LUN194	TRUE	/RAID/data/Yersinia_Pestis/bams/this_study_bams/LUN194_merged.bam
+SK110	TRUE	/RAID/data/Yersinia_Pestis/bams/this_study_bams/SK110_merged.bam

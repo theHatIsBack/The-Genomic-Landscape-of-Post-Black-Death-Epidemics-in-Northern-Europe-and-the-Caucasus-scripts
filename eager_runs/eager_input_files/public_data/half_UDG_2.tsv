@@ -1,0 +1,17 @@
+Sample_Name	Library_ID	Lane	Colour_Chemistry	SeqType	Organism	Strandedness	UDG_Treatment	R1	R2	BAM
+G488	G488	0	4	SE	Homo sapiens	double	half	/RAID/data/Yersinia_Pestis/old_public_samples/eager_output/halfUDG/1st_run_lenient_mapping/results/fastq_from_bams/G488_udghalf_libmerged_rmdup.fastq	NA	NA
+G701	G701	0	4	SE	Homo sapiens	double	half	/RAID/data/Yersinia_Pestis/old_public_samples/eager_output/halfUDG/1st_run_lenient_mapping/results/fastq_from_bams/G701_udghalf_libmerged_rmdup.fastq	NA	NA
+TRP002	TRP002	0	4	SE	Homo sapiens	double	half	/RAID/data/Yersinia_Pestis/old_public_samples/eager_output/halfUDG/1st_run_lenient_mapping/results/fastq_from_bams/TRP002_udghalf_libmerged_rmdup.fastq	NA	NA
+LAR11	LAR11_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/LAR11_udghalf_libmerged_rmdup.fastq	NA	NA
+LAR8	LAR8_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/LAR8_udghalf_libmerged_rmdup.fastq	NA	NA
+MAJ75	MAJ75_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/MAJ75_udghalf_libmerged_rmdup.fastq	NA	NA
+MAJ46	MAJ46_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/MAJ46_udghalf_libmerged_rmdup.fastq	NA	NA
+MAJ38	MAJ38_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/MAJ38_udghalf_libmerged_rmdup.fastq	NA	NA
+AMIENS268	AMIENS268_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/AMIENS268_udghalf_libmerged_rmdup.fastq	NA	NA
+LAR27	LAR27_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/LAR27_udghalf_libmerged_rmdup.fastq	NA	NA
+SQ8723	SQ8723_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/SQ8723_udghalf_libmerged_rmdup.fastq	NA	NA
+SQ8833	SQ8833_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/SQ8833_udghalf_libmerged_rmdup.fastq	NA	NA
+SQ8962	SQ8962_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/SQ8962_udghalf_libmerged_rmdup.fastq	NA	NA
+KRA018	KRA018_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/KRA018_udghalf_libmerged_rmdup.fastq	NA	NA
+KRA028	KRA028_udghalf_libmerged_rmdup	0	2	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/half-UDG/1st_half_of_run/fastqs_from_bams/KRA028_udghalf_libmerged_rmdup.fastq	NA	NA
+BSK001	ERR9355392	0	4	SE	Y. pestis	double	half	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/rerun_BSK001/half-UDG/fastqs_from_bams/BSK001_udghalf_libmerged_rmdup.fastq	NA	NA

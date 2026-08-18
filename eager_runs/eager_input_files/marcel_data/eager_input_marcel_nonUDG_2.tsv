@@ -1,0 +1,4 @@
+Sample_Name	Library_ID	Lane	Colour_Chemistry	SeqType	Organism	Strandedness	UDG_Treatment	R1	R2	BAM
+MAL003	MAL003	0	2	SE	Y. pestis	double	none	/RAID/data/Yersinia_Pestis/marcels_data/eager_output/nonUDG/fastq_from_bams/MAL003.fastq	NA	NA
+MAL004	MAL004	0	2	SE	Y. pestis	double	none	/RAID/data/Yersinia_Pestis/marcels_data/eager_output/nonUDG/fastq_from_bams/MAL004.fastq	NA	NA
+MAL007	MAL007	0	2	SE	Y. pestis	double	none	/RAID/data/Yersinia_Pestis/marcels_data/eager_output/nonUDG/fastq_from_bams/MAL007.fastq	NA	NA

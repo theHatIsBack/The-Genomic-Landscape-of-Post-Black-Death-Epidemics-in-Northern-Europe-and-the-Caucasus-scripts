@@ -1,0 +1,4 @@
+Sample_Name	Library_ID	Lane	Colour_Chemistry	SeqType	Organism	Strandedness	UDG_Treatment	R1	R2	BAM
+KRA004	KRA004_libmerged.trimmed	0	4	SE	Y. pestis	single	none	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/non-UDG/bams_that_will_be_merged/fastqs_from_bams/KRA004_libmerged.trimmed.fastq	NA	NA
+KRA028	KRA028.trimmed	0	4	SE	Y. pestis	single	none	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/non-UDG/bams_that_will_be_merged/fastqs_from_bams/KRA028.trimmed.fastq	NA	NA
+BSK001	ERR9355397	0	4	SE	Y. pestis	single	none	/RAID/data/Yersinia_Pestis/new_ancient_samples_2023/eager_output/rerun_BSK001/non-UDG/fastqs_from_bams/ERR9355397.trimmed.fastq	NA	NA

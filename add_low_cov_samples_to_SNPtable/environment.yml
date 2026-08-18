@@ -1,0 +1,10 @@
+name: iqtree2_env
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - iqtree=2.2.2.7
+  - snp-dists=0.8.2
+  - samtools=1.22.1
+

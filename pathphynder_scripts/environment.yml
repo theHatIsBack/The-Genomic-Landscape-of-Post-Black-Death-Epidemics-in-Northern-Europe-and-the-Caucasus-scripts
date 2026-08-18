@@ -1,0 +1,9 @@
+name: pathPhynder
+channels:
+  - conda-forge
+  - bioconda
+  - https://repo.anaconda.com/pkgs/main
+  - https://repo.anaconda.com/pkgs/r
+dependencies:
+  - pathphynder=1.2.3
+  - samtools=1.20

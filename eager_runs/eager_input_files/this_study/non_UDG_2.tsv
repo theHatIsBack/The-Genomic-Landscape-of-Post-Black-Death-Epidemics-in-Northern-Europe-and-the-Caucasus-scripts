@@ -1,0 +1,7 @@
+Sample_Name	Library_ID	Lane	Colour_Chemistry	SeqType	Organism	Strandedness	UDG_Treatment	R1	R2	BAM
+LUN153	LUN153	0	2	SE	Y. pestis	single	none	/RAID/data/Yersinia_Pestis/this_study/eager_output/nonUDG_not_mixed/1st_run_lenient_mapping/results/damage_rescaling/reads_from_bams/LUN153b_E1L1A1_75_rmdup_rescaled.fastq	NA	NA
+LUN402	LUN402	0	2	SE	Y. pestis	single	none	/RAID/data/Yersinia_Pestis/this_study/eager_output/nonUDG_not_mixed/1st_run_lenient_mapping/results/damage_rescaling/reads_from_bams/LUN_402_E1L1A1_79_rmdup_rescaled.fastq	NA	NA
+LUN431	LUN431	0	2	SE	Y. pestis	single	none	/RAID/data/Yersinia_Pestis/this_study/eager_output/nonUDG_not_mixed/1st_run_lenient_mapping/results/damage_rescaling/reads_from_bams/LUN_431_E1L1A1_80_rmdup_rescaled.fastq	NA	NA
+SK111	SK111	0	2	SE	Y. pestis	single	none	/RAID/data/Yersinia_Pestis/this_study/eager_output/nonUDG_not_mixed/1st_run_lenient_mapping/results/damage_rescaling/reads_from_bams/SK111_udgnone_libmerged_rmdup_rescaled.fastq	NA	NA
+THS28343	THS28343	0	2	SE	Y. pestis	single	none	/RAID/data/Yersinia_Pestis/this_study/eager_output/nonUDG_not_mixed/1st_run_lenient_mapping/results/damage_rescaling/reads_from_bams/THS28343nU_YP_reseq_27_rmdup_rescaled.fastq	NA	NA
+USK13	USK13	0	2	SE	Y. pestis	single	none	/RAID/data/Yersinia_Pestis/this_study/eager_output/nonUDG_not_mixed/1st_run_lenient_mapping/results/damage_rescaling/reads_from_bams/USK13nU_YP_reseq_11_rmdup_rescaled.fastq	NA	NA
