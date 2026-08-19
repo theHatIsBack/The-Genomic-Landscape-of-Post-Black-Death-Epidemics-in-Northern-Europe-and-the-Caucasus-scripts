@@ -45,10 +45,6 @@ function parse_commandline()
             help = "filepath defining the output directory. defualt is '.' "
             arg_type = String
             default = "./"
-        "--SNP_table", "-S"
-            help = "filepath defining the location of the file that contains the SNP table"
-            arg_type = String
-            #defualt = "NA"
         "--positions_to_mask", "-p"
             help = "filepath defining the location of the file to use for masking"
             arg_type = String
