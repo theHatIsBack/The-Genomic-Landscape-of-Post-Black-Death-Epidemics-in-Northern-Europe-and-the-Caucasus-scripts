@@ -1,0 +1,10 @@
+# table produced by calculations.DamageProfiler
+# using mapped file USK13_rmdup.bam
+# Sample ID: USK13_rmdup.bam
+DNA base frequencies Sample
+A	C	G	T
+0.2738068888834669	0.2262228691830169	0.22508217234756725	0.27488806958594897
+
+DNA base frequencies Reference
+A	C	G	T
+0.271875526337177	0.22818572215149316	0.22700232552514968	0.2729364259861802

@@ -1,0 +1,10 @@
+# table produced by calculations.DamageProfiler
+# using mapped file SK25_rmdup.bam
+# Sample ID: SK25_rmdup.bam
+DNA base frequencies Sample
+A	C	G	T
+0.2953954608419964	0.20453907454536563	0.20738963946558042	0.29267582514705753
+
+DNA base frequencies Reference
+A	C	G	T
+0.2953429231170979	0.20723408895106785	0.20802122089698355	0.28940176703485065

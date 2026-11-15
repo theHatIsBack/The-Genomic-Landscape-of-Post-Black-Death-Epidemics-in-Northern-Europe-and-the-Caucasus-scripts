@@ -1,0 +1,85 @@
+2025-10-19 22:51:44 INFO  StartCalculations:262 - DamageProfiler v0.4.9
+2025-10-19 22:51:44 INFO  StartCalculations:274 - Analysis of file (-i):wf737_rmdup.bam
+Output folder (-o):/RAID/data/Yersinia_Pestis/HR_analysis/HR_pipeline_output/mapping/eager_output/mixed/this_study/2nd_run_strict_mapping/work/ae/f7d644db55ed8cca2dc1f20779f50b/./wf737_rmdup
+Reference (-r, optional) :great_polytomy_ref.fasta
+Specie (-s, optional):null
+Species list (-sf, optional):null
+Length (-l): 100
+Threshold (-t): 15
+Height yaxis (-yaxis): 0.3
+x-axis min ID histogram (-xaxis_histo_min): -1.0
+x-axis max ID histogram (-xaxis_histo_max): -1.0
+x-axis min length histogram (-xaxis_histo_length_min): -1.0
+x-axis max length histogram (-xaxis_histo_length_max): -1.0
+
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 100 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 200 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 300 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 400 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 500 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 600 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 700 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 800 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 900 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 1000 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 1100 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 1200 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 1300 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 1400 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 1500 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 1600 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 1700 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 1800 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 1900 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 2000 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 2100 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 2200 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 2300 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 2400 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 2500 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 2600 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 2700 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 2800 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 2900 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 3000 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 3100 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 3200 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 3300 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 3400 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 3500 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 3600 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 3700 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 3800 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 3900 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 4000 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 4100 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 4200 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 4300 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 4400 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 4500 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 4600 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 4700 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 4800 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 4900 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 5000 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 5100 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 5200 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 5300 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 5400 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 5500 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 5600 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 5700 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 5800 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 5900 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 6000 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 6100 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 6200 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 6300 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 6400 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 6500 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:115 - 6600 Reads processed.
+2025-10-19 22:51:45 INFO  StartCalculations:952 - Values normalized ....
+2025-10-19 22:51:45 INFO  StartCalculations:133 - -------------------
+2025-10-19 22:51:45 INFO  StartCalculations:134 - # reads used for damage calculation: 6647
+2025-10-19 22:51:45 INFO  StartCalculations:376 - Output files generated
+2025-10-19 22:51:45 INFO  StartCalculations:316 - Runtime of Module was: 1 seconds.

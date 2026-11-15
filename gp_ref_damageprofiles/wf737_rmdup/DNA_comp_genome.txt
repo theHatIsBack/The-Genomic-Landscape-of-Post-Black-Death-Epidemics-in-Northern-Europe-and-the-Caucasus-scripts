@@ -1,0 +1,10 @@
+# table produced by calculations.DamageProfiler
+# using mapped file wf737_rmdup.bam
+# Sample ID: wf737_rmdup.bam
+DNA base frequencies Sample
+A	C	G	T
+0.2914062723726151	0.2071167219947176	0.2107392958394921	0.29073770979317515
+
+DNA base frequencies Reference
+A	C	G	T
+0.29124230415203745	0.21218107358801513	0.21134217793186316	0.28523444432808426

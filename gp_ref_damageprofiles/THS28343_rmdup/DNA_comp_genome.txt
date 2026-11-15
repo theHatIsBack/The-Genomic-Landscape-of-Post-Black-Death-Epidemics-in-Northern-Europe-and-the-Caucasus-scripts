@@ -1,0 +1,10 @@
+# table produced by calculations.DamageProfiler
+# using mapped file THS28343_rmdup.bam
+# Sample ID: THS28343_rmdup.bam
+DNA base frequencies Sample
+A	C	G	T
+0.27344249809596344	0.22601675552170603	0.2265003808073115	0.27404036557501904
+
+DNA base frequencies Reference
+A	C	G	T
+0.27174567372535874	0.22737040226162628	0.22802953525409006	0.272854388758925

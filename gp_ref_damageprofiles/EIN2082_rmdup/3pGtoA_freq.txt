@@ -1,0 +1,19 @@
+# table produced by calculations.DamageProfiler
+# using mapped file EIN2082_rmdup.bam
+# Sample ID: EIN2082_rmdup.bam
+pos	3pG>A
+1	0.005518763796909493
+2	0.0
+3	0.0
+4	0.0
+5	0.0012224938875305623
+6	0.0
+7	0.0013531799729364006
+8	0.0
+9	0.0
+10	0.0
+11	0.0
+12	0.002162162162162162
+13	0.0010660980810234541
+14	0.0
+15	0.0

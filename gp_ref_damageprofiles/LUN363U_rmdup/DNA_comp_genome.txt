@@ -1,0 +1,10 @@
+# table produced by calculations.DamageProfiler
+# using mapped file LUN363_rmdup.bam
+# Sample ID: LUN363_rmdup.bam
+DNA base frequencies Sample
+A	C	G	T
+0.28711109056446765	0.21684156996902593	0.21783551384586936	0.27821182562063707
+
+DNA base frequencies Reference
+A	C	G	T
+0.28699893661288084	0.22171621434185584	0.21820241342641825	0.27308243561884504

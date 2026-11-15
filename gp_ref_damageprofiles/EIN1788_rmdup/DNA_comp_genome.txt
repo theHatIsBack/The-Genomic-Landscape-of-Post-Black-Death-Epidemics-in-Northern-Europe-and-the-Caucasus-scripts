@@ -1,0 +1,10 @@
+# table produced by calculations.DamageProfiler
+# using mapped file EIN1788_rmdup.bam
+# Sample ID: EIN1788_rmdup.bam
+DNA base frequencies Sample
+A	C	G	T
+0.30083979889026574	0.20846849833329387	0.19886027293463934	0.29183142984180105
+
+DNA base frequencies Reference
+A	C	G	T
+0.30065134916685754	0.2120294239219434	0.19931442472494057	0.28800480218625846

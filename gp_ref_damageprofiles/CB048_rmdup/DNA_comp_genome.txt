@@ -1,0 +1,10 @@
+# table produced by calculations.DamageProfiler
+# using mapped file CB048_rmdup.bam
+# Sample ID: CB048_rmdup.bam
+DNA base frequencies Sample
+A	C	G	T
+0.30660146699266505	0.20984107579462102	0.19850244498777506	0.2850550122249389
+
+DNA base frequencies Reference
+A	C	G	T
+0.3065068493150685	0.21131971624266144	0.19899706457925637	0.2831763698630137

@@ -1,0 +1,21 @@
+2025-10-19 22:48:39 INFO  StartCalculations:262 - DamageProfiler v0.4.9
+2025-10-19 22:48:39 INFO  StartCalculations:274 - Analysis of file (-i):CB048_rmdup.bam
+Output folder (-o):/RAID/data/Yersinia_Pestis/HR_analysis/HR_pipeline_output/mapping/eager_output/mixed/this_study/2nd_run_strict_mapping/work/4d/edad52c0d4b9f9308994aee2fbc788/./CB048_rmdup
+Reference (-r, optional) :great_polytomy_ref.fasta
+Specie (-s, optional):null
+Species list (-sf, optional):null
+Length (-l): 100
+Threshold (-t): 15
+Height yaxis (-yaxis): 0.3
+x-axis min ID histogram (-xaxis_histo_min): -1.0
+x-axis max ID histogram (-xaxis_histo_max): -1.0
+x-axis min length histogram (-xaxis_histo_length_min): -1.0
+x-axis max length histogram (-xaxis_histo_length_max): -1.0
+
+2025-10-19 22:48:39 INFO  StartCalculations:115 - 100 Reads processed.
+2025-10-19 22:48:39 INFO  StartCalculations:115 - 200 Reads processed.
+2025-10-19 22:48:39 INFO  StartCalculations:952 - Values normalized ....
+2025-10-19 22:48:39 INFO  StartCalculations:133 - -------------------
+2025-10-19 22:48:39 INFO  StartCalculations:134 - # reads used for damage calculation: 293
+2025-10-19 22:48:39 INFO  StartCalculations:376 - Output files generated
+2025-10-19 22:48:39 INFO  StartCalculations:316 - Runtime of Module was: 0 seconds.

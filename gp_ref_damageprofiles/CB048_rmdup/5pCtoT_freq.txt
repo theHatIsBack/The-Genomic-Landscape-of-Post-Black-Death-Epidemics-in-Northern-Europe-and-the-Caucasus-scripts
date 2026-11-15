@@ -1,0 +1,19 @@
+# table produced by calculations.DamageProfiler
+# using mapped file CB048_rmdup.bam
+# Sample ID: CB048_rmdup.bam
+pos	5pC>T
+1	0.03409090909090909
+2	0.014925373134328358
+3	0.0
+4	0.02631578947368421
+5	0.0
+6	0.0
+7	0.0
+8	0.014925373134328358
+9	0.0
+10	0.0
+11	0.0
+12	0.0
+13	0.0
+14	0.03125
+15	0.0
